@@ -3,4 +3,5 @@ description: "Shared root namespace for Björn Ottosson's documents."
 homepage: "https://rule.codes"
 readme:
   family: E
+embedded-target: Bottosson
 layer: standards
