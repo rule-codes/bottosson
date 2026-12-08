@@ -4,4 +4,4 @@ homepage: "https://rule.codes"
 readme:
   family: E
 embedded-target: Bottosson
-layer: standards
+class: standard
